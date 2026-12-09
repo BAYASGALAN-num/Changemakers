@@ -1,3 +1,7 @@
+/* AI server address. Defaults to a local server; set window.API_URL
+   before this script loads to point at a deployed server instead. */
+const API_URL = window.API_URL || "http://localhost:3000/api/ask";
+
 const STAGE_LABELS = ["Understand", "Explore", "Reason", "Refine", "Insight"];
 
 /* One icon language for the whole app: 24x24 viewBox, 2px round
@@ -896,7 +900,7 @@ async function callTutor(payload) {
     try {
 
         result = await fetch(
-            "http://localhost:3000/api/ask",
+            API_URL,
             {
                 method: "POST",
 
@@ -919,7 +923,7 @@ async function callTutor(payload) {
     } catch (networkError) {
 
         throw new Error(
-            "NETWORK: Could not reach the AI server at localhost:3000. Is it running?"
+            "NETWORK: Could not reach the AI server at " + API_URL + ". Is it running?"
         );
     }
 

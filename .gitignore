@@ -1,2 +1,6 @@
 server/node_modules/
 server/.env
+.env
+npm-debug.log*
+.DS_Store
+Thumbs.db

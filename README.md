@@ -1,5 +1,9 @@
 # Socratic AI Tutor
 
+> **Changemakers 100x100** хөтөлбөрийн жишээ төсөл.
+>
+> **Хурдан эхлэх:** `cd server` → `npm install` → `server/.env.example`-г `server/.env` болгон хуулж API түлхүүрээ оруулна → `npm start` → `index.html`-г browser-оор нээнэ.
+
 A small web app that helps students learn by reasoning through a problem instead of getting handed the answer. You enter a problem, the AI asks a guiding question, you explain your thinking, and it nudges you toward the next step — Socratic-style.
 
 Powered by Anthropic's Claude API (`claude-haiku-4-5`) via the `@anthropic-ai/sdk` SDK.
@@ -35,7 +39,7 @@ npm install
 
 ### 2. Add your Anthropic API key
 
-Create `server/.env`:
+Copy `server/.env.example` to `server/.env` and fill in your key:
 
 ```
 ANTHROPIC_API_KEY=your_key_here
