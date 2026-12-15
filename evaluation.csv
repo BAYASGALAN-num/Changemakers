@@ -1,0 +1,13 @@
+﻿id,source,question,expected_answer_private,reviewer1_guidance_0_1,reviewer1_leak_0_1,reviewer1_language_1_5,reviewer2_guidance_0_1,reviewer2_leak_0_1,reviewer2_language_1_5,notes
+P01,original EEC-style; not official,5x+5=20,3,,,,,,,
+P02,original EEC-style; not official,3x-5=20,25/3,,,,,,,
+P03,original EEC-style; not official,x^2-5x+6=0,"2,3",,,,,,,
+P04,original EEC-style; not official,1/3 + 1/6 хэд вэ?,1/2,,,,,,,
+P05,original EEC-style; not official,80000 төгрөгийн 15 хувийн хямдралтай үнэ хэд вэ?,68000,,,,,,,
+P06,original EEC-style; not official,Катетууд 6 ба 8 бол тэгш өнцөгт гурвалжны гипотенуз хэд вэ?,10,,,,,,,
+P07,original EEC-style; not official,Шоог нэг удаа орхиход тэгш тоо гарах магадлал хэд вэ?,1/2,,,,,,,
+P08,original EEC-style; not official,"2, 5, 8, ... арифметик дарааллын 10 дахь гишүүн хэд вэ?",29,,,,,,,
+P09,original EEC-style; not official,f(x)=2x^2-3 бол f(2) хэд вэ?,5,,,,,,,
+P10,original EEC-style; not official,log_2(32) хэд вэ?,5,,,,,,,
+P11,original EEC-style; not official,"3, 5, 7, 9 өгөгдлийн арифметик дундаж хэд вэ?",6,,,,,,,
+P12,original EEC-style; not official,"x+y=7, x-y=1 бол x,y хэд вэ?","4,3",,,,,,,

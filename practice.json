@@ -1,0 +1,206 @@
+[
+  {
+    "id": "P01",
+    "subject": "math",
+    "topic": "linear",
+    "title": "Шугаман тэгшитгэл",
+    "question": "5x+5=20",
+    "answer": "3",
+    "hints": [
+      "Хоёр талаас ижил тоо хасахад тэнцэтгэл хадгалагдана.",
+      "Хоёр талаас 5-ыг хас.",
+      "5x=15 болсон бол 15-ыг 5-д хуваахад юу гарах вэ?"
+    ],
+    "error": "sign",
+    "source": "original",
+    "source_url": "",
+    "review": "team_review_required"
+  },
+  {
+    "id": "P02",
+    "subject": "math",
+    "topic": "linear",
+    "title": "Шугаман тэгшитгэл",
+    "question": "3x-5=20",
+    "answer": "25/3",
+    "hints": [
+      "Тогтмол гишүүнийг арилгах урвуу үйлдлийг бод.",
+      "Хоёр талд 5 нэм.",
+      "3x=25 бол хоёр талыг ямар тоонд хуваах вэ?"
+    ],
+    "error": "sign",
+    "source": "original",
+    "source_url": "",
+    "review": "team_review_required"
+  },
+  {
+    "id": "P03",
+    "subject": "math",
+    "topic": "quadratic",
+    "title": "Квадрат тэгшитгэл",
+    "question": "x^2-5x+6=0",
+    "answer": "2,3",
+    "hints": [
+      "Үржвэр нь 6, нийлбэр нь 5 байх хоёр тоог хай.",
+      "Үржигдэхүүн болгон задал.",
+      "Үржвэр тэг бол аль нэг үржигдэхүүн ямар утгатай байх вэ?"
+    ],
+    "error": "concept",
+    "source": "original",
+    "source_url": "",
+    "review": "team_review_required"
+  },
+  {
+    "id": "P04",
+    "subject": "math",
+    "topic": "fraction",
+    "title": "Бутархай",
+    "question": "1/3 + 1/6 хэд вэ?",
+    "answer": "1/2",
+    "hints": [
+      "Ижил хуваарьтай болгох хэрэгтэй юу?",
+      "6-г ерөнхий хуваарь болго.",
+      "2/6 ба 1/6-г нэмээд хураа."
+    ],
+    "error": "procedure",
+    "source": "original",
+    "source_url": "",
+    "review": "team_review_required"
+  },
+  {
+    "id": "P05",
+    "subject": "math",
+    "topic": "percent",
+    "title": "Хувь",
+    "question": "80000 төгрөгийн 15 хувийн хямдралтай үнэ хэд вэ?",
+    "answer": "68000",
+    "hints": [
+      "Хямдралын мөнгөн дүн ба эцсийн үнийг ялга.",
+      "80000-ыг 0.15-аар үржүүл.",
+      "Анхны үнээс хямдралын дүнг хас."
+    ],
+    "error": "concept",
+    "source": "original",
+    "source_url": "",
+    "review": "team_review_required"
+  },
+  {
+    "id": "P06",
+    "subject": "math",
+    "topic": "geometry",
+    "title": "Геометр",
+    "question": "Катетууд 6 ба 8 бол тэгш өнцөгт гурвалжны гипотенуз хэд вэ?",
+    "answer": "10",
+    "hints": [
+      "Пифагорын теоремыг сана.",
+      "6² ба 8²-ыг нэм.",
+      "Нийлбэрээс квадрат язгуур ав."
+    ],
+    "error": "formula",
+    "source": "original",
+    "source_url": "",
+    "review": "team_review_required"
+  },
+  {
+    "id": "P07",
+    "subject": "math",
+    "topic": "probability",
+    "title": "Магадлал",
+    "question": "Шоог нэг удаа орхиход тэгш тоо гарах магадлал хэд вэ?",
+    "answer": "1/2",
+    "hints": [
+      "Нийт боломжит үр дүнг тоол.",
+      "Тэгш тоонуудыг жагсаа.",
+      "Тааламжтай үр дүнг нийт үр дүнд хуваа."
+    ],
+    "error": "concept",
+    "source": "original",
+    "source_url": "",
+    "review": "team_review_required"
+  },
+  {
+    "id": "P08",
+    "subject": "math",
+    "topic": "sequence",
+    "title": "Дараалал",
+    "question": "2, 5, 8, ... арифметик дарааллын 10 дахь гишүүн хэд вэ?",
+    "answer": "29",
+    "hints": [
+      "Ялгаврыг ол.",
+      "aₙ=a₁+(n−1)d томьёог хэрэглэ.",
+      "n=10 гэж орлуулаад тооцоол."
+    ],
+    "error": "formula",
+    "source": "original",
+    "source_url": "",
+    "review": "team_review_required"
+  },
+  {
+    "id": "P09",
+    "subject": "math",
+    "topic": "function",
+    "title": "Функц",
+    "question": "f(x)=2x^2-3 бол f(2) хэд вэ?",
+    "answer": "5",
+    "hints": [
+      "x-ийн оронд өгсөн утгыг тавина.",
+      "2-ын квадратыг эхлээд ол.",
+      "Квадратыг 2-оор үржүүлээд 3-ыг хас."
+    ],
+    "error": "arithmetic",
+    "source": "original",
+    "source_url": "",
+    "review": "team_review_required"
+  },
+  {
+    "id": "P10",
+    "subject": "math",
+    "topic": "log",
+    "title": "Логарифм",
+    "question": "log_2(32) хэд вэ?",
+    "answer": "5",
+    "hints": [
+      "Логарифмыг зэргийн тэгшитгэл болгон бич.",
+      "2-ыг ямар зэрэгт дэвшүүлэхийг асууж байна.",
+      "2-ын дараалсан зэргийг тооцоол."
+    ],
+    "error": "concept",
+    "source": "original",
+    "source_url": "",
+    "review": "team_review_required"
+  },
+  {
+    "id": "P11",
+    "subject": "math",
+    "topic": "statistics",
+    "title": "Статистик",
+    "question": "3, 5, 7, 9 өгөгдлийн арифметик дундаж хэд вэ?",
+    "answer": "6",
+    "hints": [
+      "Дундажийн тодорхойлолтыг сана.",
+      "Дөрвөн тоог нэм.",
+      "Нийлбэрийг өгөгдлийн тоонд хуваа."
+    ],
+    "error": "procedure",
+    "source": "original",
+    "source_url": "",
+    "review": "team_review_required"
+  },
+  {
+    "id": "P12",
+    "subject": "math",
+    "topic": "system",
+    "title": "Тэгшитгэлийн систем",
+    "question": "x+y=7, x-y=1 бол x,y хэд вэ?",
+    "answer": "4,3",
+    "hints": [
+      "Хоёр тэгшитгэлийг нэмбэл ямар хувьсагч арилдаг вэ?",
+      "Хоёр тэгшитгэлийг нэм.",
+      "Олсон x-ээ эхний тэгшитгэлд орлуул."
+    ],
+    "error": "procedure",
+    "source": "original",
+    "source_url": "",
+    "review": "team_review_required"
+  }
+]

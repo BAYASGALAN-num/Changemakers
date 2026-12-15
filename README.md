@@ -1,65 +1,19 @@
-# Socratic AI Tutor
+# Changemakers Socratic AI V2
+FastAPI + OpenRouter + SQLite, optional Supabase mirror. Separate replacement MVP, not a patch to the original Node.js repository.
 
-> **Changemakers 100x100** хөтөлбөрийн жишээ төсөл.
->
-> **Хурдан эхлэх:** `cd server` → `npm install` → `server/.env.example`-г `server/.env` болгон хуулж API түлхүүрээ оруулна → `npm start` → `index.html`-г browser-оор нээнэ.
-
-A small web app that helps students learn by reasoning through a problem instead of getting handed the answer. You enter a problem, the AI asks a guiding question, you explain your thinking, and it nudges you toward the next step — Socratic-style.
-
-Powered by Anthropic's Claude API (`claude-haiku-4-5`) via the `@anthropic-ai/sdk` SDK.
-
-## How it works
-
-- **Start Learning** — submit a problem; the tutor asks one guiding question to help you identify what matters in it.
-- **Submit reasoning** — explain your thinking; the tutor evaluates it and asks the next guiding question.
-- **I'm stuck** — get a small hint, never the final answer.
-
-The tutor is instructed to never give the final answer outright, ask guiding questions, and never shame or criticize the student.
-
-## Project structure
-
+## Windows
+Python 3.11+; extract ZIP; open PowerShell in project folder.
 ```
-index.html       Frontend UI
-script.js        Frontend logic (calls the local API)
-style.css        Styling
-server/
-  server.js      Express server, calls the Claude API
-  package.json   Server dependencies
-  .env           ANTHROPIC_API_KEY (not committed — see Setup)
+py -m pip install -r requirements.txt
+py -m uvicorn app:app --host 127.0.0.1 --port 8000
 ```
+Open http://127.0.0.1:8000. Demo is deterministic, not an LLM. For live AI copy `.env.example` to `.env`, set OPENROUTER_API_KEY and APP_ACCESS_CODE, and verify model IDs in OpenRouter. Never commit `.env`. Restart server. Rotate any previously exposed keys.
 
-## Setup
+## Render
+Upload extracted files preserving folders to a new repository or branch. Python Web Service. Build: `pip install -r requirements.txt`. Start: `uvicorn app:app --host 0.0.0.0 --port $PORT`. Set environment variables as above. SQLite on free Render is ephemeral. Optional Supabase: run supabase.sql in SQL editor and configure SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY server-side. Supabase mirrors consented sessions only; reading sessions remains local. Access code is not individual authentication. Do not expose paid inference publicly without access control.
 
-### 1. Install server dependencies
+## Data role
+`data/practice.json`: original practice problems, not official EEC items. `data/knowledge.json`: guidance notes with provenance; team review required. `data/classifier_train.json`: small hand-labelled training examples, multinomial naive Bayes with math pattern override. Retrieval is lexical ranking, not vector embeddings. `data/evaluation.csv` and `data/injection_tests.csv`: evaluation templates, not completed evaluations. No full MMLU or MathDial dataset imported. Review source records and licenses before expanding; collect official EEC tasks separately with year, page, question number, URL, reviewer. No student personal data should be entered. Local chat storage is not opt-in; consent controls remote mirror only.
 
-```bash
-cd server
-npm install
-```
-
-### 2. Add your Anthropic API key
-
-Copy `server/.env.example` to `server/.env` and fill in your key:
-
-```
-ANTHROPIC_API_KEY=your_key_here
-```
-
-Get a key from the [Anthropic Console](https://console.anthropic.com/settings/keys).
-
-### 3. Start the server
-
-```bash
-npm start
-```
-
-The API listens on `http://localhost:3000`.
-
-### 4. Open the app
-
-Open `index.html` in your browser. It calls the API at `http://localhost:3000/api/ask`, so the server must be running first.
-
-## Notes
-
-- `server/.env` holds a real API key — keep it out of version control.
-- If Claude returns an `overloaded_error` or rate-limit error, that's a transient issue on Anthropic's side; retry the request.
+## Test
+`python -m pytest -q` — five local tests. Live API, Supabase, browser interaction, real student evaluation, and classifier accuracy not independently verified. Prompt and regex guards cannot guarantee zero answer leakage.
